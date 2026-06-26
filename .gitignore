@@ -1,0 +1,13 @@
+.DS_Store
+
+# Godot local/generated data.
+.godot/
+
+# Local build output.
+build/
+exports/
+
+# Temporary logs and editor state.
+*.log
+*.tmp
+*.swp
